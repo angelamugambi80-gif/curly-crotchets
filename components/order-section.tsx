@@ -9,7 +9,7 @@ export function OrderSection() {
       className="mx-auto max-w-6xl px-6 py-16 md:py-24"
     >
       <div className="flex flex-col items-center gap-6 rounded-3xl bg-primary px-6 py-14 text-center text-primary-foreground md:py-20">
-        <div className="flex flex-col items-center gap-6 rounded-2xl border-2 border-dashed border-primary-foreground/50 px-6 py-10 md:px-16">
+        <div className="flex flex-col items-center gap-6 px-6 md:px-16">
           <h2
             id="order-heading"
             className="text-balance font-heading text-3xl font-semibold tracking-tight md:text-5xl"
